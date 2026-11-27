@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="formbox"><h1>Checkout</h1><p>Order total: <strong>₹{{ total }}</strong></p><p class="muted">Demo checkout only. This project does not collect online payments.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button class="button">Place order</button></form></div>{% endblock %}
